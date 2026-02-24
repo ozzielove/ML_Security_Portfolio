@@ -1,0 +1,43 @@
+# Core ML Frameworks (choose one or both)
+torch==2.1.2              # PyTorch - recommended for adversarial ML
+tensorflow==2.15.0        # TensorFlow - alternative framework
+
+# Deep Learning Utilities
+torchvision==0.16.2       # PyTorch vision utilities
+torchattacks==0.4.12      # PyTorch adversarial attack library
+
+# Data & Scientific Computing
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.3
+scikit-learn==1.3.2
+
+# Adversarial ML & Security
+foolbox==4.1.1            # Adversarial attack framework
+cleverhans==4.0.0         # Adversarial ML library (TensorFlow/PyTorch)
+
+# Visualization
+matplotlib==3.8.1
+seaborn==0.13.0
+plotly==5.18.0
+
+# Jupyter & Development
+jupyter==1.0.0
+jupyterlab==4.0.9
+notebook==7.0.6
+ipython==8.17.2
+
+# Utilities
+tqdm==4.66.1              # Progress bars
+python-dotenv==1.0.0      # Environment variables
+pyyaml==6.0.1            # YAML config support
+
+# Testing & Quality
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1            # Code formatting
+flake8==6.1.0             # Linting
+
+# Additional
+requests==2.31.0
+cryptography==41.0.7      # For privacy/encryption demos
